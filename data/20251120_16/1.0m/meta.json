@@ -1,0 +1,10 @@
+{
+    "freq": 868100000.0,
+    "sample_rate": 1000000.0,
+    "distance": 1.0,
+    "rx_bw": 40000000.0,
+    "rx_gain": 30,
+    "rx_channel": 0,
+    "duration": 10,
+    "total_samples": 10000000
+}
